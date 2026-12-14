@@ -1,5 +1,5 @@
 # WindMillOctopusAdapter-spm
 
-Production tag `5.12.0` · Product `OctopusAdapter`.
+Production tag `5.12.1` · Product `OctopusAdapter`.
 
-Includes the ToBid adapter binary; pulls ToBidSDK `5.12.0` and the official ad network SDK as dependencies.
+Includes the ToBid adapter binary; pulls ToBidSDK `5.12.1` and the official ad network SDK as dependencies.
