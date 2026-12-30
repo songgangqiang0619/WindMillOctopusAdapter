@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": true,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/f3455792e743f37ce313812df6cbfd39ee4a0c142838aab3cfcb4d24e373d50d/WindMillOctopusAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/061bd8b1cd012ecee5100074aa4b0fe9755f7a8a54b022e5b338a263e51783f8/WindMillOctopusAdapter.xcframework.zip",
     "filename": "WindMillOctopusAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "9391b8964a0a84b3719737993a175e44409e8e8a8078bce612a92cbc4f99279b",
+      "Package.swift": "929ce7145453efc6a61444ca47ea624cc47418c70837ef8cc765d9ec52eb3f62",
       "Sources/OctopusAdapterSupport/Support.swift": "78bfea5110a89b70d8fa1eaca3073517c554ef6c7961653e3768fb103354e0a4"
     },
     "product": "OctopusAdapter",
-    "repo": "WindMillOctopusAdapter-spm",
-    "sha256": "f3455792e743f37ce313812df6cbfd39ee4a0c142838aab3cfcb4d24e373d50d",
-    "tag": "5.12.1",
-    "url": "https://github.com/songgangqiang0619/WindMillOctopusAdapter-spm.git"
+    "repo": "WindMillOctopusAdapter",
+    "sha256": "061bd8b1cd012ecee5100074aa4b0fe9755f7a8a54b022e5b338a263e51783f8",
+    "tag": "5.12.2",
+    "url": "https://github.com/songgangqiang0619/WindMillOctopusAdapter.git"
   },
-  "plan_sha256": "e9837251d0754b6a44f6fbfa737411885ce48e9f561a953cac7725245864c10e",
-  "sdk_version": "5.12.0",
-  "source_commit": "da1ab55ef232822000058725bc298691c8d9b9b1",
+  "plan_sha256": "9695be3ed652d616a545a7060e43fd2dfa6b2097b184eff4d3b303b9510d0207",
+  "sdk_version": "5.12.1",
+  "source_commit": "0dbfdd1159ff67c3616dd6c72ae6413a581d7cad",
   "status": "product"
 }
