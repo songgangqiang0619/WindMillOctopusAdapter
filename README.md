@@ -1,4 +1,4 @@
-# WindMillOctopusAdapter-spm
+# WindMillOctopusAdapter
 
 Production tag `5.12.1` · Product `OctopusAdapter`.
 
